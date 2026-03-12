@@ -30,7 +30,7 @@ mkTarget {
           regular5 = colors.base0E;
           regular6 = colors.base0C;
           regular7 = colors.base05;
-          bright0 = colors.base02;
+          bright0 = colors.base03;
           bright1 = colors.base08;
           bright2 = colors.base0B;
           bright3 = colors.base0A;
